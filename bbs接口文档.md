@@ -10,6 +10,6 @@
 |<b>用户||
 |注册|POST|user/register/data|email、userName、password、code
 |登录|POST|user/login/data|userName、cellphone、email、password、code
-|用户信息完善|POST|/user/profile/add|sex(0：未知，1：男，2：女)、
+|用户信息完善|POST|/user/profile/add|sex(0：未知，1：男，2：女)、birthday、description、categoryIds（分类id,以「,」隔开）、cameraNames（相机名称，以「,」隔开）、lensNames（镜头名称，以「,」隔开）、toolNames（工具名称，以「,」隔开）
 
 
