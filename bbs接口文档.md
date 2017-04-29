@@ -7,6 +7,10 @@
 }
 </code>
 
+* 403
+<code> { "success": false, "message": "403 Permission Denied !", "errorCode": 2, "vars": null }
+</code>
+
 
 
 | 名称 | 方法 | 地址 | 参数
