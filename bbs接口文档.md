@@ -1,3 +1,14 @@
+* 需要登录的返回信息
+<code> {
+	"success": false,
+	"message": "请先登录",
+	"errorCode": 1,
+	"vars": null
+}
+</code>
+
+
+
 | 名称 | 方法 | 地址 | 参数
 | --- | --- |---| ---
 |<b>图片|||
