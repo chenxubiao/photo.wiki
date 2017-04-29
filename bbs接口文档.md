@@ -6,7 +6,7 @@
 |图片分享时上传接口|POST|/picture/upload/project
 |用户头像、背景图上传接口|POST|/picture/upload/profile
 |<b>首页
-|首页图片信息|GET|/picture/index/data?size=10
+|首页瀑布流图片信息|GET|/picture/index/data?size=10
 |<b>用户||
 |注册|POST|user/register/data|email、userName、password、code
 |登录|POST|user/login/data|userName、cellphone、email、password、code
