@@ -1,0 +1,15 @@
+| 名称 | 方法 | 地址 | 参数
+| --- | --- |---| ---
+|<b>图片|||
+|图片下载接口|GET|/picture/download?id=1
+|所有图片显示接口|GET|/picture/show?id=1
+|图片分享时上传接口|POST|/picture/upload/project
+|用户头像、背景图上传接口|POST|/picture/upload/profile
+|<b>首页
+|首页图片信息|GET|/picture/index/data?size=10
+|<b>用户||
+|注册|POST|user/register/data|email、userName、password、code
+|登录|POST|user/login/data|userName、cellphone、email、password、code
+|用户信息完善|POST|/user/profile/add|sex(0：未知，1：男，2：女)、
+
+
