@@ -26,6 +26,8 @@
 |注册|POST|user/register/data|email、userName、password、code
 |登录|POST|user/login/data|userName、cellphone、email、password、code
 |用户信息完善|POST|/user/profile/add|sex(0：未知，1：男，2：女)、birthday、description、categoryIds（分类id,以「,」隔开）、cameraNames（相机名称，以「,」隔开）、lensNames（镜头名称，以「,」隔开）、toolNames（工具名称，以「,」隔开）
+|更改用户背景图|POST|/user/background/update|picId,图片上传后的图片id
+|更改用户头像|POST|/user/avatar/update|picId,图片id
 |退出登录|POST|/user/logout/data|
 |用户首页数据|GET|/user/home/data|userId,当不传时为本人首页，其他为他人，返回信息......
 
