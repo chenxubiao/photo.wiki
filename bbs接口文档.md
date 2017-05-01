@@ -30,7 +30,6 @@
 |更改用户头像|POST|/user/avatar/update|picId,图片id
 |退出登录|POST|/user/logout/data|
 |关注/取关用户|POST|/user/follow/data|userId，关注或取关的用户id
-
 |用户首页数据|GET|/user/home/data|userId,当不传时为本人首页，其他为他人，返回信息......
 
 
