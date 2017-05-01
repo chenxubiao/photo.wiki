@@ -27,5 +27,5 @@
 |登录|POST|user/login/data|userName、cellphone、email、password、code
 |用户信息完善|POST|/user/profile/add|sex(0：未知，1：男，2：女)、birthday、description、categoryIds（分类id,以「,」隔开）、cameraNames（相机名称，以「,」隔开）、lensNames（镜头名称，以「,」隔开）、toolNames（工具名称，以「,」隔开）
 |退出登录|POST|/user/logout/data|
-
+|用户首页数据|/user/home/data|GET|userId,当不传时为本人首页，其他为他人，返回信息......
 
