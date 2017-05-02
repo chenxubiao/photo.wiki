@@ -15,7 +15,7 @@
 
 | 名称 | 方法 | 地址 | 参数
 | --- | --- |---| ---
-|<b>图片|||
+| <b>图片上传下载 |||
 |图片下载接口|GET|/picture/download?id=1
 |所有图片显示接口|GET|/picture/show?id=1
 |图片分享时上传接口|POST|/picture/upload/project
