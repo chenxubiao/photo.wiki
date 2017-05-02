@@ -31,5 +31,8 @@
 |退出登录|POST|/user/logout/data|
 |关注/取关用户|POST|/user/follow/data|userId，关注或取关的用户id
 |用户首页数据|GET|/user/home/data|userId,当不传时为本人首页，其他为他人，返回信息......
+|<b>图片项目|||
+|图片发布|POST|/project/publish/data|<b>picId</b>（图片id）、title（图片标题）、categoryId（分类id）、tagIds（标签id，以「,」分隔）、description（描述）
+|获取分类下拉列表数据|GET|/tag/category/list/data|
 
 
