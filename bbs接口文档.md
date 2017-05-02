@@ -35,5 +35,6 @@
 |<b>图片项目|||
 |图片发布|POST|/project/publish/data|<b>picId</b>（图片id）、title（图片标题）、categoryId（分类id）、tagIds（标签id，以「,」分隔）、description（描述）
 |获取分类下拉列表数据|GET|/tag/category/list/data|
+|不/喜欢图片处理|POST|/project/like/update/data|<b>picId(图片id)</b>，若之前已喜欢，访问此接口时会取消喜欢，反之添加喜欢
 
 
