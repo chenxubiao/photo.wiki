@@ -30,7 +30,7 @@
 |更改用户头像|POST|/user/avatar/update|picId,图片id
 |退出登录|POST|/user/logout/data|
 |关注/取关用户|POST|/user/follow/update|userId，关注或取关的用户id
-|显示关注用户列表|GET|/user/follow/show|userId(不带时，默认返回本人关注用户列表，求他人关注用户列表时，需填值)、type(数字，0:求关注者  1:求被关注者)、page、size
+|显示关注用户列表|GET|/user/follow/show|userId(不带时，默认返回本人关注用户列表，求他人关注用户列表时，需填值)、type(数字，0：显示粉丝  1:显示关注)、page、size
 |用户首页数据|GET|/user/home/data|userId,当不传时为本人首页，其他为他人，返回信息......
 |<b>图片项目|||
 |图片发布|POST|/project/publish/data|<b>picId</b>（图片id）、title（图片标题）、categoryId（分类id）、tagIds（标签id，以「,」分隔）、description（描述）
