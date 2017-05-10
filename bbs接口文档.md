@@ -29,7 +29,7 @@
 |更改用户背景图|POST|/user/background/update|picId,图片上传后的图片id
 |更改用户头像|POST|/user/avatar/update|picId,图片id
 |退出登录|POST|/user/logout/data|
-|关注/取关用户|POST|/user/follow/data|userId，关注或取关的用户id
+|关注/取关用户|POST|/user/follow/update|userId，关注或取关的用户id
 |显示关注用户列表|GET|/user/follow/show|userId(不带时，默认返回本人关注用户列表，求他人关注用户列表时，需填值)、type(数字，0:求关注者  1:求被关注者)、page、size
 |用户首页数据|GET|/user/home/data|userId,当不传时为本人首页，其他为他人，返回信息......
 |<b>图片项目|||
